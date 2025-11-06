@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Undefined
+  - enemy
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - bounderies
+  - Water
+  - UI
+  - player
+  - enemys
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 2379947935
+    locked: 0
+  - name: weapons
+    uniqueID: 1313805049
+    locked: 0
+  - name: Objeks
+    uniqueID: 2459673403
+    locked: 0
+  - name: Foreground
+    uniqueID: 812173145
+    locked: 0
+  - name: UI
+    uniqueID: 197780499
+    locked: 0
+  m_RenderingLayers:
+  - Default
